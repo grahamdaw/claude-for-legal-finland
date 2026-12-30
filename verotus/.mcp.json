@@ -1,11 +1,5 @@
 {
   "mcpServers": {
-    "adeu": {
-      "command": "npx",
-      "args": ["-y", "@adeu/mcp-server"],
-      "title": "Adeu",
-      "description": "Word-dokumenttien (.docx) ei-tuhoava redlineäminen. Veroasioissa: muokkaa olemassa olevaa oikaisuvaatimusta, ennakkoratkaisuhakemusta tai veromuistiota natiiveina Word Track Changes -muutoksina (read_docx, process_document_batch). Paikallinen npx, ei tiliä."
-    },
     "oik-ai": {
       "type": "http",
       "url": "https://oik.ai/mcp",
